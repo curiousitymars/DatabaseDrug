@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html> 
+  <head><title>Drug Database Identifier</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+
+    <style>
+      body {background-color: lightgray}
+      h1 {
+        width: 1000px;
+        font-size:50px;
+      }
+      .button {
+        height: 100px;
+        width: 1000px;
+        font-size: 30px;
+        font-family: sans-serif;
+      }
+      .header {
+  margin: 20px;
+  background: #555;
+  color: #f1f1f1;
+  font-family: diary-angelique;
+}
+      h2 {
+        margin-top: 10px;
+        font-family: garamond;
+        padding-left: 250px;
+        padding-right: 250px;
+      }
+      p {
+        margin-top: 30px;
+        font-size: 20px;
+        font-family: garamond;
+        padding-left: 250px;
+        padding-right: 250px;
+      }
+    #hpic {
+        width:300px;
+        height:300px;
+        border: 5px solid black;
+        border-radius: 10px;
+        padding: 5px;
+    }
+    #button1{
+      font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+    }
+    strong {
+      font-weight: bold;
+      font-size: x-large;
+    }
+    </style>
+<script>
+    function play(){
+  setTimeout(function(){document.getElementById('button1').innerHTML = "Loading..."}, 6000);
+    document.getElementById("button1").innerHTML = "Loading...";
+      document.getElementById("p1").innerHTML = "";
+      document.getElementById("infor").innerHTML = "";
+      navigate();
+    }
+    function navigate(){
+        setTimeout(function(){window.location = "Symptom.html"}, 1000);
+    }
+
+    
+  </script>
+
+
+  </head>
+  <body>
+    
+    
+    <center>
+      <div class="header" id="myHeader">
+        <h1> Drug Database Identifier </h1>
+        
+</div>
+    <img src="HomePicture.png" id="hpic">
+    <br>
+    <br>
+    <br>
+    <br>
+      <h2 id="infor"> Click the button below to begin your consultation. We will first find out what your symptom is, and then what medication
+        you should use to treat it. For each medication, we will provide detailed information on it.
+      </h2>
+      <br>
+      <br>
+      <button class  = "btn btn-success button" id="button1" onclick="play();">Begin </button>
+      <br>
+      <br>
+      <br>
+      <br>
+
+      <p id="p1">
+        Our website is merely an attempt to inform people about actions they should take towards
+        their health, but also to raise awareness that medications aren't always the solution
+        and they may have adverse affects on health if one doesn't do their research properly. <p>
+
+    </center>
+  </body>
+</html>

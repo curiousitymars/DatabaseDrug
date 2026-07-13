@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html> 
+  <head><title>Select Your Symptom! </title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+
+    <style>
+      body {background-color: lightgray}
+      h1 {
+        width: 1000px;
+        font-size:50px;
+      }
+      .button {
+        height: 100px;
+        width: 1000px;
+        font-size: 30px;
+        font-family: sans-seriff;
+        margin-top: 40px;
+      }
+      .button:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+      #Hea {
+          font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+      #Hea:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+      #chil {
+          font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+      #chil:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }  
+      #r {
+          font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+        #r:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+      #f {
+          font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+        #f:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+      #co {
+          font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+        #co:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+      #sn {
+          font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+        #sn:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+    #n {
+          font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+        #n:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+    #v {
+          font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+        #v:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+    #d {
+          font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+        #d:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+    #sne {
+          font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+        #sne:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+    #con {
+          font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+        #con:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+    #ach {
+          font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+        #ach:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+    #swe {
+          font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+        swe:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+    #bac {
+         font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+        #bac:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+    #oth {
+          font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+        #oth:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+      #allergy {
+          font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+        #allergy:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+      #dia {
+          font-family: 'Times New Roman', Times, serif;
+      font-weight: 600;
+      color: black;
+      background-color: white;
+      border: 5px solid black;
+      border-radius: 10px;
+      padding: 5px;
+        }
+        #dia:hover{
+        background-color: black;
+        color:white;
+        box-shadow: 0cap;
+      }
+      .header {
+  padding: 10px 16px;
+  background: #555;
+  color: #f1f1f1;
+  font-family: diary-angelique;
+        
+}
+
+    </style>
+<script>
+    function heads(){
+        setTimeout(function(){document.getElementById('Hea').innerHTML = "Loading..."}, 6000);
+        window.location = "Headache.html";
+    }
+    function chi(){
+        setTimeout(function(){document.getElementById('chil').innerHTML = "Loading..."}, 6000);
+        window.location = "Chills.html";
+    }
+    function ras(){
+        setTimeout(function(){document.getElementById('r').innerHTML = "Loading..."}, 6000);
+        window.location = "Rash.html";
+    }
+    function fev(){
+        setTimeout(function(){document.getElementById('f').innerHTML = "Loading..."}, 6000);
+        window.location = "Fever.html";
+    }
+    function cou(){
+        setTimeout(function(){document.getElementById('co').innerHTML = "Loading..."}, 6000);
+        window.location = "Cough.html";
+    }
+    function sne(){
+        setTimeout(function(){document.getElementById('sne').innerHTML = "Loading..."}, 6000);
+        window.location = "Sneezing.html";
+    }
+    function nau(){
+        setTimeout(function(){document.getElementById('n').innerHTML = "Loading..."}, 6000);
+        window.location = "Nausea.html";
+    }
+    function vom(){
+        setTimeout(function(){document.getElementById('v').innerHTML = "Loading..."}, 6000);
+        window.location = "Vomitting.html";
+    }
+    function diz(){
+        setTimeout(function(){document.getElementById('d').innerHTML = "Loading..."}, 6000);
+        window.location = "Headache.html";
+    }
+    function stu(){
+        setTimeout(function(){document.getElementById('sn').innerHTML = "Loading..."}, 6000);
+        window.location = "Stuffy Nose.html";
+    }
+    function con(){
+        setTimeout(function(){document.getElementById('con').innerHTML = "Loading..."}, 6000);
+        window.location = "Constipation.html";
+    }
+    function ach(){
+        setTimeout(function(){document.getElementById('ach').innerHTML = "Loading..."}, 6000);
+        window.location = "Aching.html";
+    }
+    function swe(){
+        setTimeout(function(){document.getElementById('swe').innerHTML = "Loading..."}, 6000);
+        window.location = "Swelling.html";
+    }
+    function bac(){
+        setTimeout(function(){document.getElementById('bac').innerHTML = "Loading..."}, 6000);
+        window.location = "Bacterial Infections.html";
+    }
+    function oth(){
+        setTimeout(function(){document.getElementById('oth').innerHTML = "Loading..."}, 6000);
+        window.location = "Other Infections.html";
+    }
+    function allergy(){
+        setTimeout(function(){document.getElementById('allergy').innerHTML = "Loading..."}, 6000);
+        window.location = "Allergies.html";
+    }
+    function dia(){
+        setTimeout(function(){document.getElementById('dia').innerHTML = "Loading..."}, 6000);
+        window.location = "Diarrhea.html";
+    }
+  
+    
+</script>
+  </head>
+  <body>
+    
+    
+    <center>
+      <div class="header" id="myHeader">
+        <h1> Select Your Symptom! </h1>
+</div>
+          <button class  = "btn btn-success button" class="button" onclick = "heads();" id = "Hea">Headache </button>
+      
+      <button class  = "btn btn-success button" class="button" onclick = "chi();" id = "chil">Chills </button>
+      
+      <button class  = "btn btn-success button"  onclick = "ras();" id = "r">Rashes </button>
+      <button class  = "btn btn-success button"  onclick = "fev();" id = "f">Fever </button>
+      <button class  = "btn btn-success button"  onclick = "cou();" id = "co">Coughing </button>
+      <button class  = "btn btn-success button"  onclick = "sne();" id = "sne">Sneezing </button>
+      <button class  = "btn btn-success button"  onclick = "nau();" id = "n">Nausea </button>
+      <button class  = "btn btn-success button"  onclick = "vom();" id = "v">Vomiting </button>
+      <button class  = "btn btn-success button"  onclick = "stu();" id = "sn">Stuffy Nose </button>
+      <button class  = "btn btn-success button"  onclick = "diz();" id = "d">Dizziness </button>
+      <button class  = "btn btn-success button"  onclick = "con();" id = "con">Constipation </button>
+      <button class  = "btn btn-success button"  onclick = "ach();" id = "ach">Achiness (Body Pain) </button>
+      <button class  = "btn btn-success button"  onclick = "swe();" id = "swe">Swelling</button>
+      <button class  = "btn btn-success button"  onclick = "bac();" id = "bac">Bacterial Infection</button>
+      <button class  = "btn btn-success button"  onclick = "oth();" id = "oth">Other Infections</button>
+      <button class  = "btn btn-success button"  onclick = "allergy();" id = "allergy">Allergies</button>
+      <button class  = "btn btn-success button"  onclick = "dia();" id = "dia">Diarrhea</button>
+  
+    </center>
+  </body>
+
+ 
+</html>
+
+
